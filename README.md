@@ -1,2 +1,2 @@
 # Emmanuel-ANGISO-
-Je suis artiste musicien gospel
+Je suis un artiste musicien gospel
